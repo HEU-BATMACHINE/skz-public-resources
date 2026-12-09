@@ -49,43 +49,57 @@
 
 ###  https://w3id.org/emmo#D20ParticleSize
 emmo:D20ParticleSize rdf:type owl:Class ;
+                     emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particle diameter below which 20% of the particle volume lies"@en ;
                      rdfs:label "D20ParticleSize"@en ;
+                     skos:prefLabel "D20ParticleSize"@en ;
                      skos:definition "Particle diameter below which 20% of the particle volume lies (20th percentile of the cumulative volume-based particle size distribution)."@en .
 
 
 ###  https://w3id.org/emmo#D30ParticleSize
 emmo:D30ParticleSize rdf:type owl:Class ;
+                     emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particle diameter below which 30% of the particle volume lies"@en ;
                      rdfs:label "D30ParticleSize"@en ;
+                     skos:prefLabel "D30ParticleSize"@en ;
                      skos:definition "Particle diameter below which 30% of the particle volume lies (30th percentile of the cumulative volume-based particle size distribution)."@en .
 
 
 ###  https://w3id.org/emmo#D40ParticleSize
 emmo:D40ParticleSize rdf:type owl:Class ;
+                     emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particle diameter below which 40% of the particle volume lies"@en ;
                      rdfs:label "D40ParticleSize"@en ;
+                     skos:prefLabel "D40ParticleSize"@en ;
                      skos:definition "Particle diameter below which 40% of the particle volume lies (40th percentile of the cumulative volume-based particle size distribution)."@en .
 
 
 ###  https://w3id.org/emmo#D70ParticleSize
 emmo:D70ParticleSize rdf:type owl:Class ;
+                     emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particle diameter below which 70% of the particle volume lies"@en ;
                      rdfs:label "D70ParticleSize"@en ;
+                     skos:prefLabel "D70ParticleSize"@en ;
                      skos:definition "Particle diameter below which 70% of the particle volume lies (70th percentile of the cumulative volume-based particle size distribution)."@en .
 
 
 ###  https://w3id.org/emmo#D80ParticleSize
 emmo:D80ParticleSize rdf:type owl:Class ;
+                     emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particle diameter below which 80% of the particle volume lies"@en ;
                      rdfs:label "D80ParticleSize"@en ;
+                     skos:prefLabel "D80ParticleSize"@en ;
                      skos:definition "Particle diameter below which 80% of the particle volume lies (80th percentile of the cumulative volume-based particle size distribution)."@en .
 
 
 ###  https://w3id.org/emmo#D99ParticleSize
 emmo:D99ParticleSize rdf:type owl:Class ;
+                     emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particle diameter below which 99% of the particle volume lies"@en ;
                      rdfs:label "D99ParticleSize"@en ;
+                     skos:prefLabel "D99ParticleSize"@en ;
                      skos:definition "Particle diameter below which 99% of the particle volume lies (99th percentile of the cumulative volume-based particle size distribution)."@en .
 
 
 ###  https://w3id.org/emmo#SquaremetrePerCubicCentimetre
 emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class ;
+                                   emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Unit of surface area per volume, equal to one square metre per cubic centimetre"@en ;
                                    rdfs:label "SquaremetrePerCubicCentimetre"@en ;
+                                   skos:prefLabel "SquaremetrePerCubicCentimetre"@en ;
                                    skos:definition "Derived unit of specific surface area per volume, equal to one square metre per cubic centimetre (m2/cm3)."@en .
 
 
@@ -108,7 +122,7 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class ;
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d80"@en ;
+                                          skos:prefLabel "D80"@en ;
                                           emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 80% of the particle volume and 20% are larger"@en ;
                                           skos:definition "Particles smaller than or equal to this size comprise 80% of the particle volume and 20% are larger"@en .
 
@@ -120,7 +134,7 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class ;
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d99"@en ;
+                                          skos:prefLabel "D99"@en ;
                                           emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 99% of the particle volume and 1% are larger"@en ;
                                           skos:definition "Particles smaller than or equal to this size comprise 99% of the particle volume and 1% are larger"@en .
 
@@ -132,7 +146,7 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class ;
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d70"@en ;
+                                          skos:prefLabel "D70"@en ;
                                           emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 70% of the particle volume and 30% are larger"@en ;
                                           skos:definition "Particles smaller than or equal to this size comprise 70% of the particle volume and 30% are larger"@en .
 
@@ -170,7 +184,7 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class ;
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d40"@en ;
+                                          skos:prefLabel "D40"@en ;
                                           emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 40% of the particle volume and 60% are larger"@en ;
                                           skos:definition "Particles smaller than or equal to this size comprise 40% of the particle volume and 60% are larger"@en .
 
@@ -181,7 +195,7 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class ;
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d20"@en ;
+                                          skos:prefLabel "D20"@en ;
                                           emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 20% of the particle volume and 80% are larger"@en ;
                                           skos:definition "Particles smaller than or equal to this size comprise 20% of the particle volume and 80% are larger"@en .
 
@@ -218,7 +232,7 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class ;
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d30"@en ;
+                                          skos:prefLabel "D30"@en ;
                                           emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 30% of the particle volume and 70% are larger"@en ;
                                           skos:definition "Particles smaller than or equal to this size comprise 30% of the particle volume and 70% are larger"@en .
 
@@ -242,7 +256,7 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class ;
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d10"@en ;
+                                          skos:prefLabel "D10"@en ;
                                           emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 10% of the particle volume and 90% are larger"@en ;
                                           skos:definition "Particles smaller than or equal to this size comprise 10% of the particle volume and 90% are larger"@en .
 
@@ -266,7 +280,7 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class ;
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d50"@en ;
+                                          skos:prefLabel "D50"@en ;
                                           emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 50% of the particle volume and 50% are larger"@en ;
                                           skos:definition "Particles smaller than or equal to this size comprise 50% of the particle volume and 50% are larger"@en .
 
@@ -302,7 +316,7 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class ;
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d90"@en ;
+                                          skos:prefLabel "D90"@en ;
                                           emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 90% of the particle volume and 10% are larger"@en ;
                                           skos:definition "Particles smaller than or equal to this size comprise 90% of the particle volume and 10% are larger"@en .
 

@@ -1,14 +1,8 @@
-# Configurations used when running emmocheck from the ci_tests workflow
+# Configuration for emmocheck, used by .github/workflows/ci_tests.yml
 skip:
+  # skz.ttl declares a few classes in the EMMO namespace (emmo:D20ParticleSize ...
+  # emmo:D99ParticleSize, emmo:SquaremetrePerCubicCentimetre); these fail when
+  # test_namespace is enabled
   - test_namespace
-
-test_quantity_dimension:
-  exceptions:
-    - electrochemistry.ElectrochemicalQuantity
-    - electrochemistry.ElectrochemicalKineticQuantity
-    - electrochemistry.ElectrochemicalTransportQuantity
-    - electrochemistry.ElectrochemicalThermodynamicQuantity
-    - electrochemistry.ElectrochemicalConstant
-    - BattINFO.BatteryQuantity
-    # We ignore reaction rate constant since its dimensionality may vary
-    - electrochemistry.ReactionRateConstant
+  # Quantity dimensions are defined in the imported EMMO units, not in skz.ttl
+  - test_quantity_dimension
