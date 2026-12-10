@@ -7,15 +7,29 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
 @base <https://w3id.org/skz/public/ontology#> .
 
 <https://w3id.org/skz/public/ontology> rdf:type owl:Ontology ;
                                         owl:imports <https://w3id.org/emmo/1.0.0-beta7/disciplines/prefixedunits> ,
                                                     <https://w3id.org/emmo/domain/electrochemistry/0.12.1-beta/electrochemistry> ;
+                                        rdfs:label "Slurry measurement(viscosity)-SKZ domain ontology"@en ;
+                                        rdfs:comment "An extension of the EMMO ontology defining the quantities measured by SKZ for battery slurry characterisation (rheology/viscosity and particle size distribution)."@en ;
+                                        dcterms:title "Slurry measurement(viscosity)-SKZ domain ontology"@en ;
+                                        dcterms:description "An extension of the EMMO ontology defining the quantities measured by SKZ for battery slurry characterisation (rheology/viscosity and particle size distribution)."@en ;
+                                        dcterms:bibliographicCitation "SINTEF (2024). Slurry measurement(viscosity)-SKZ domain ontology (version 0.1.0). https://w3id.org/skz/public/ontology/0.1.0. https://doi.org/10.5281/zenodo.11408589"@en ;
+                                        dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+                                        vann:preferredNamespacePrefix "skz" ;
+                                        vann:preferredNamespaceUri <https://w3id.org/skz/public/ontology#> ;
+                                        dcterms:created "2024-05-29"^^xsd:date ;
+                                        dcterms:issued "2024-05-29"^^xsd:date ;
+                                        dcterms:modified "2026-12-08"^^xsd:date ;
+                                        dcterms:publisher "SINTEF" ;
                                         dcterms:contributor "SINTEF"@en ,
                                                             "SINTEF Industry"@en ;
-                                        dcterms:creator "Sridevi Krishnamurthi, Simon Clark"@en ;
-                                        dcterms:title "Slurry measurement(viscosity)-SKZ domain ontology"@en ;
+                                        dcterms:creator "Sridevi Krishnamurthi (SINTEF)"@en ,
+                                                        "Simon Clark (SINTEF)"@en ;
+                                        owl:versionIRI <https://w3id.org/skz/public/ontology/0.1.0> ;
                                         owl:versionInfo "0.1.0"@en .
 
 #################################################################
@@ -34,31 +48,59 @@
 #################################################################
 
 ###  https://w3id.org/emmo#D20ParticleSize
-emmo:D20ParticleSize rdf:type owl:Class .
+emmo:D20ParticleSize rdf:type owl:Class ;
+                     emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particle diameter below which 20% of the particle volume lies"@en ;
+                     rdfs:label "D20ParticleSize"@en ;
+                     skos:prefLabel "D20ParticleSize"@en ;
+                     skos:definition "Particle diameter below which 20% of the particle volume lies (20th percentile of the cumulative volume-based particle size distribution)."@en .
 
 
 ###  https://w3id.org/emmo#D30ParticleSize
-emmo:D30ParticleSize rdf:type owl:Class .
+emmo:D30ParticleSize rdf:type owl:Class ;
+                     emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particle diameter below which 30% of the particle volume lies"@en ;
+                     rdfs:label "D30ParticleSize"@en ;
+                     skos:prefLabel "D30ParticleSize"@en ;
+                     skos:definition "Particle diameter below which 30% of the particle volume lies (30th percentile of the cumulative volume-based particle size distribution)."@en .
 
 
 ###  https://w3id.org/emmo#D40ParticleSize
-emmo:D40ParticleSize rdf:type owl:Class .
+emmo:D40ParticleSize rdf:type owl:Class ;
+                     emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particle diameter below which 40% of the particle volume lies"@en ;
+                     rdfs:label "D40ParticleSize"@en ;
+                     skos:prefLabel "D40ParticleSize"@en ;
+                     skos:definition "Particle diameter below which 40% of the particle volume lies (40th percentile of the cumulative volume-based particle size distribution)."@en .
 
 
 ###  https://w3id.org/emmo#D70ParticleSize
-emmo:D70ParticleSize rdf:type owl:Class .
+emmo:D70ParticleSize rdf:type owl:Class ;
+                     emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particle diameter below which 70% of the particle volume lies"@en ;
+                     rdfs:label "D70ParticleSize"@en ;
+                     skos:prefLabel "D70ParticleSize"@en ;
+                     skos:definition "Particle diameter below which 70% of the particle volume lies (70th percentile of the cumulative volume-based particle size distribution)."@en .
 
 
 ###  https://w3id.org/emmo#D80ParticleSize
-emmo:D80ParticleSize rdf:type owl:Class .
+emmo:D80ParticleSize rdf:type owl:Class ;
+                     emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particle diameter below which 80% of the particle volume lies"@en ;
+                     rdfs:label "D80ParticleSize"@en ;
+                     skos:prefLabel "D80ParticleSize"@en ;
+                     skos:definition "Particle diameter below which 80% of the particle volume lies (80th percentile of the cumulative volume-based particle size distribution)."@en .
 
 
 ###  https://w3id.org/emmo#D99ParticleSize
-emmo:D99ParticleSize rdf:type owl:Class .
+emmo:D99ParticleSize rdf:type owl:Class ;
+                     emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particle diameter below which 99% of the particle volume lies"@en ;
+                     rdfs:label "D99ParticleSize"@en ;
+                     skos:prefLabel "D99ParticleSize"@en ;
+                     skos:definition "Particle diameter below which 99% of the particle volume lies (99th percentile of the cumulative volume-based particle size distribution)."@en .
 
 
 ###  https://w3id.org/emmo#SquaremetrePerCubicCentimetre
-emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
+emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class ;
+                                   emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Unit of surface area per volume, equal to one square metre per cubic centimetre"@en ;
+                                   rdfs:label "SquaremetrePerCubicCentimetre"@en ;
+                                   skos:prefLabel "SquaremetrePerCubicCentimetre"@en ;
+                                   skos:definition "Derived unit of specific surface area per volume, equal to one square metre per cubic centimetre (m2/cm3)."@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_1601f02c_6573_55ce_b0fb_b12e20997cff
@@ -69,7 +111,8 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:someValuesFrom emmo:Newton
                                                           ] ;
                                           skos:prefLabel "NormalForce"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "normal force F (N):with which the upper plate presses on the sample (with this you can also observe shrinkage - negative sign)"@en .
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "normal force F (N):with which the upper plate presses on the sample (with this you can also observe shrinkage - negative sign)"@en ;
+                                          skos:definition "normal force F (N):with which the upper plate presses on the sample (with this you can also observe shrinkage - negative sign)"@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_1c281f6a_ac29_4809_931e_7200ed02eea5
@@ -79,8 +122,9 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d80"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 80% of the particle volume and 20% are larger"@en .
+                                          skos:prefLabel "D80"@en ;
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 80% of the particle volume and 20% are larger"@en ;
+                                          skos:definition "Particles smaller than or equal to this size comprise 80% of the particle volume and 20% are larger"@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_24cdd3c7_76c2_4ed6_932f_f3a244890c02
@@ -90,8 +134,9 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d99"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 99% of the particle volume and 1% are larger"@en .
+                                          skos:prefLabel "D99"@en ;
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 99% of the particle volume and 1% are larger"@en ;
+                                          skos:definition "Particles smaller than or equal to this size comprise 99% of the particle volume and 1% are larger"@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_29127e9a_f510_4896_8335_f8d5c120db81
@@ -101,8 +146,9 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d70"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 70% of the particle volume and 30% are larger"@en .
+                                          skos:prefLabel "D70"@en ;
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 70% of the particle volume and 30% are larger"@en ;
+                                          skos:definition "Particles smaller than or equal to this size comprise 70% of the particle volume and 30% are larger"@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_2da50370_a54d_5165_8244_6477f389f596
@@ -113,7 +159,8 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:someValuesFrom emmo:RadianPerSecond
                                                           ] ;
                                           skos:prefLabel "AngularVelocity"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "angular velocity θ'(t) (rad/s):is the rate of change of angular deflection of rotating geometry"@en .
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "angular velocity θ'(t) (rad/s):is the rate of change of angular deflection of rotating geometry"@en ;
+                                          skos:definition "angular velocity θ'(t) (rad/s):is the rate of change of angular deflection of rotating geometry"@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_431878b6_4cce_5998_99af_0978f9d13a93
@@ -137,8 +184,9 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d40"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 40% of the particle volume and 60% are larger"@en .
+                                          skos:prefLabel "D40"@en ;
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 40% of the particle volume and 60% are larger"@en ;
+                                          skos:definition "Particles smaller than or equal to this size comprise 40% of the particle volume and 60% are larger"@en .
 
 ###  https://w3id.org/skz/public/ontology#skz_697e8e60_6b25_460d_84c0_40d25b8759b2
 :skz_697e8e60_6b25_460d_84c0_40d25b8759b2 rdf:type owl:Class ;
@@ -147,8 +195,9 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d20"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 20% of the particle volume and 80% are larger"@en .
+                                          skos:prefLabel "D20"@en ;
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 20% of the particle volume and 80% are larger"@en ;
+                                          skos:definition "Particles smaller than or equal to this size comprise 20% of the particle volume and 80% are larger"@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_6acb304d_62f9_56b8_a39e_5446f68e7184
@@ -172,7 +221,8 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:someValuesFrom emmo:DegreeCelsius
                                                           ] ;
                                           skos:prefLabel "Temperature"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "temperature of the system and sample"@en .
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "temperature of the system and sample"@en ;
+                                          skos:definition "temperature of the system and sample"@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_7d991a95_3116_4968_8445_42bffcb94bd5
@@ -182,8 +232,9 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d30"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 30% of the particle volume and 70% are larger"@en .
+                                          skos:prefLabel "D30"@en ;
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 30% of the particle volume and 70% are larger"@en ;
+                                          skos:definition "Particles smaller than or equal to this size comprise 30% of the particle volume and 70% are larger"@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_84494825_d879_582e_b1d2_8506e7016a5b
@@ -194,7 +245,8 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:someValuesFrom emmo:ReciprocalSecond
                                                           ] ;
                                           skos:prefLabel "ShearRate"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "shear rate ɣ̇ (s⁻¹):is the rate at which a progressive shear strain is applied to some material, causing shearing to the material."@en .
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "shear rate ɣ̇ (s⁻¹):is the rate at which a progressive shear strain is applied to some material, causing shearing to the material."@en ;
+                                          skos:definition "shear rate ɣ̇ (s⁻¹):is the rate at which a progressive shear strain is applied to some material, causing shearing to the material."@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_8561dd93_b147_54a1_9d1c_11348a1b6e12
@@ -204,8 +256,9 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d10"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 10% of the particle volume and 90% are larger"@en .
+                                          skos:prefLabel "D10"@en ;
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 10% of the particle volume and 90% are larger"@en ;
+                                          skos:definition "Particles smaller than or equal to this size comprise 10% of the particle volume and 90% are larger"@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_86287ab3_5a17_500d_86b7_0625efce90fa
@@ -216,7 +269,8 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:someValuesFrom emmo:PascalSecond
                                                           ] ;
                                           skos:prefLabel "Viscosity"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "viscosity η (Pa∙s):viscosity of a fluid is a measure of its resistance to deformation at a given rate."@en .
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "viscosity η (Pa∙s):viscosity of a fluid is a measure of its resistance to deformation at a given rate."@en ;
+                                          skos:definition "viscosity η (Pa∙s):viscosity of a fluid is a measure of its resistance to deformation at a given rate."@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_88784b81_1408_5098_a0ba_abd0a6663647
@@ -226,8 +280,9 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d50"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 50% of the particle volume and 50% are larger"@en .
+                                          skos:prefLabel "D50"@en ;
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 50% of the particle volume and 50% are larger"@en ;
+                                          skos:definition "Particles smaller than or equal to this size comprise 50% of the particle volume and 50% are larger"@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_8f82765b_0f13_580c_936d_96154ed4d1c4
@@ -238,7 +293,8 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:someValuesFrom emmo:Second
                                                           ] ;
                                           skos:prefLabel "Texp"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "total time of experiment (include time for equilibration)"@en .
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "total time of experiment (include time for equilibration)"@en ;
+                                          skos:definition "total time of experiment (include time for equilibration)"@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_972a0ccc_bbcf_5b5e_af3c_7c58aaaee450
@@ -249,7 +305,8 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:someValuesFrom emmo:Second
                                                           ] ;
                                           skos:prefLabel "T"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "time of experiment"@en .
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "time of experiment"@en ;
+                                          skos:definition "time of experiment"@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_a1aba103_42eb_5dde_9c1e_67419c34582f
@@ -259,8 +316,9 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
                                                             owl:someValuesFrom emmo:MicroMetre
                                                           ] ;
-                                          skos:prefLabel "d90"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 90% of the particle volume and 10% are larger"@en .
+                                          skos:prefLabel "D90"@en ;
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Particles smaller than or equal to this size comprise 90% of the particle volume and 10% are larger"@en ;
+                                          skos:definition "Particles smaller than or equal to this size comprise 90% of the particle volume and 10% are larger"@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_b187de82_77e1_53c4_acf6_268de3bbc9ce
@@ -284,7 +342,8 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:someValuesFrom emmo:Pascal
                                                           ] ;
                                           skos:prefLabel "ShearStress"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "shear stress σ (Pa):is defined as shear force divided by shear surface"@en .
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "shear stress σ (Pa):is defined as shear force divided by shear surface"@en ;
+                                          skos:definition "shear stress σ (Pa):is defined as shear force divided by shear surface"@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_f7904764_0581_5d50_8848_ee5c141d0659
@@ -295,7 +354,8 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:someValuesFrom emmo:NewtonMetre
                                                           ] ;
                                           skos:prefLabel "SkzTorque"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Torque τ (N∙m)"@en .
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Torque τ (N∙m)"@en ;
+                                          skos:definition "Torque τ (N∙m)"@en .
 
 
 ###  https://w3id.org/skz/public/ontology#skz_ff44423a_3ab7_50fe_9316_53b12af02e0c
@@ -306,7 +366,8 @@ emmo:SquaremetrePerCubicCentimetre rdf:type owl:Class .
                                                             owl:someValuesFrom emmo:MilliMetre
                                                           ] ;
                                           skos:prefLabel "ShearGap"@en ;
-                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Shear gap g (mm): thickness of the liquid film (distance between two plates)"@en .
+                                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Shear gap g (mm): thickness of the liquid film (distance between two plates)"@en ;
+                                          skos:definition "Shear gap g (mm): thickness of the liquid film (distance between two plates)"@en .
 
 
 ###  Generated by the OWL API (version 4.5.26.2023-07-17T20:34:13Z) https://github.com/owlcs/owlapi
